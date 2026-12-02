@@ -1,0 +1,20 @@
+{
+  "name": "aegis-lib-telecom-outage",
+  "version": "0.1.0",
+  "description": "通信障害情報 (NTTドコモ / 楽天モバイル / ソフトバンクの公開ページ) の取り込みライブラリ (Aegis ハブ種別ライブラリ)",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/tests/*.test.js"
+  },
+  "dependencies": {
+    "aegis-lib-core": "file:../aegis-lib-core"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  }
+}
